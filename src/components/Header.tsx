@@ -14,7 +14,7 @@ export default function Header() {
           <a href="#pricing" className="hover:text-blue-700 transition-colors">Pricing</a>
           <a href="#how-it-works" className="hover:text-blue-700 transition-colors">How it works</a>
           <button className="bg-blue-700 text-white px-4 py-2 rounded-lg hover:bg-blue-800 transition-colors font-medium">
-            Go Pro — $12/mo
+            Go Pro — $9/mo
           </button>
         </nav>
       </div>

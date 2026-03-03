@@ -114,8 +114,8 @@ export default function LandingHero({ onStart }: LandingHeroProps) {
               POPULAR
             </div>
             <div className="text-blue-200 text-sm font-medium mb-2">Pro</div>
-            <div className="text-3xl font-bold mb-1">$12<span className="text-lg font-normal text-blue-200">/mo</span></div>
-            <div className="text-blue-300 text-xs mb-4">or $99/year — save 31%</div>
+            <div className="text-3xl font-bold mb-1">$9<span className="text-lg font-normal text-blue-200">/mo</span></div>
+            <div className="text-blue-300 text-xs mb-4">or $79/year — save 27%</div>
             <ul className="space-y-2 mb-6 text-sm text-blue-100">
               <li className="flex gap-2"><span className="text-blue-300">✓</span> Everything in Free</li>
               <li className="flex gap-2"><span className="text-blue-300">✓</span> Unlimited projects</li>
@@ -125,7 +125,7 @@ export default function LandingHero({ onStart }: LandingHeroProps) {
               <li className="flex gap-2"><span className="text-blue-300">✓</span> Priority support</li>
             </ul>
             <button className="w-full bg-white text-blue-700 py-2.5 rounded-xl font-semibold hover:bg-blue-50 transition-colors">
-              Start Pro — $12/mo
+              Start Pro — $9/mo
             </button>
           </div>
         </div>
